@@ -1,4 +1,5 @@
-var random_images_array = ["1363382418078.png", 
+var random_images_array = [
+"1363382418078.png", 
 "141000167429.png", 
 "1410001686910.png", 
 "1410306398205.png", 
@@ -73,7 +74,6 @@ var random_images_array = ["1363382418078.png",
 "1484879057343.png",
 "1486346829409.png",
 "1489034771085.png",
-"1489257402500.png",
 "1490418851494.png",
 "1492281060221.png",
 "1494909700688.png",
@@ -94,7 +94,11 @@ var random_images_array = ["1363382418078.png",
 "image.png",
 "aaaa.png",
 "koro.png",
-"anya.png"
+"anya.png",
+"mai.png",
+"shinobu.png",
+"shiina.png",
+"watamelon.png",
 ];
 
 checkMobile()
@@ -119,7 +123,7 @@ function getCookie(cname) {
             return c.substring(name.length, c.length);
         }
     }
-return "";
+    return "";
 }
 
 function showanimegirl() {

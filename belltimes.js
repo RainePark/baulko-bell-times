@@ -27,7 +27,7 @@ var belltimes = {
       600, // Assembly [Start]
       624, // Assembly [End]
       624, // Recess [Start]
-      644, // Recess [End]
+      643, // Recess [End]
       643, // Period 3 [Start]
       680, // Period 3 [End]
       680, // Period 4 [Start]
