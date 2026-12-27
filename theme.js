@@ -94,7 +94,10 @@ var random_images_array = ["1363382418078.png",
 "image.png",
 "aaaa.png",
 "koro.png",
-"anya.png"
+"anya.png",
+"mai.png",
+"shinobu.png",
+"shiina.png"
 ];
 
 checkMobile()
